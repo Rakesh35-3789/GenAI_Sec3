@@ -1,0 +1,5 @@
+query_id,type,query,relevant
+q1,lexical,term frequency weighting,d1
+q2,lexical,length normalization ranking,d2
+q3,semantic,dense vector embeddings for meaning,d3
+q4,semantic,evaluating first relevant result,d4

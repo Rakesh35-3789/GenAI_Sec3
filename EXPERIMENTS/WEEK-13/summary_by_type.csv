@@ -1,0 +1,7 @@
+method,type,P@1,Recall@3,MRR,nDCG@5,ms
+TF-IDF,lexical,1.0,1.0,1.0,1.0,0.263
+TF-IDF,semantic,1.0,1.0,1.0,1.0,0.169
+BM25,lexical,1.0,1.0,1.0,1.0,0.016
+BM25,semantic,1.0,1.0,1.0,1.0,0.006
+SentenceTransformer,lexical,1.0,1.0,1.0,1.0,22.85
+SentenceTransformer,semantic,1.0,1.0,1.0,1.0,15.566

@@ -1,0 +1,5 @@
+doc_id,text
+d1,TF-IDF weighs terms by frequency and inverse document frequency.
+d2,BM25 improves lexical ranking with term saturation and length normalization.
+d3,Sentence transformers encode text into dense vectors for semantic search.
+d4,MRR measures the reciprocal rank of the first relevant document.

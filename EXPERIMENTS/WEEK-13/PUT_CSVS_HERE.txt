@@ -1,0 +1,1 @@
+Place documents.csv and queries.csv in this folder before running week 13.py.

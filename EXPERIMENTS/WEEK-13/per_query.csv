@@ -1,0 +1,13 @@
+method,query_id,type,query,top3,relevant,ms,P@1,Recall@3,MRR,nDCG@5
+TF-IDF,q1,lexical,term frequency weighting,d1 d2,d1,0.3411250000000532,1,1.0,1.0,1.0
+TF-IDF,q2,lexical,length normalization ranking,d2,d2,0.18470800000014442,1,1.0,1.0,1.0
+TF-IDF,q3,semantic,dense vector embeddings for meaning,d3,d3,0.17333299999999774,1,1.0,1.0,1.0
+TF-IDF,q4,semantic,evaluating first relevant result,d4,d4,0.16449999999990084,1,1.0,1.0,1.0
+BM25,q1,lexical,term frequency weighting,d1 d2,d1,0.01808300000005758,1,1.0,1.0,1.0
+BM25,q2,lexical,length normalization ranking,d2,d2,0.013749999999923546,1,1.0,1.0,1.0
+BM25,q3,semantic,dense vector embeddings for meaning,d3,d3,0.005999999999950489,1,1.0,1.0,1.0
+BM25,q4,semantic,evaluating first relevant result,d4,d4,0.0055829999998646684,1,1.0,1.0,1.0
+SentenceTransformer,q1,lexical,term frequency weighting,d1 d2 d3,d1,36.85670800000018,1,1.0,1.0,1.0
+SentenceTransformer,q2,lexical,length normalization ranking,d2 d1 d4,d2,8.843124999999397,1,1.0,1.0,1.0
+SentenceTransformer,q3,semantic,dense vector embeddings for meaning,d3 d1 d2,d3,22.765208000000037,1,1.0,1.0,1.0
+SentenceTransformer,q4,semantic,evaluating first relevant result,d4 d2 d1,d4,8.367250000000048,1,1.0,1.0,1.0
